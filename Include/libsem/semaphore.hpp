@@ -1,7 +1,7 @@
 /**
  * @file `semaphore.hpp`
  * @author Lucas Saragosa
- * @date XXX
+ * @date 2022-10-17
  * @brief Semaphore shared header
  */
 

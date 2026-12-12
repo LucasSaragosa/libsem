@@ -1,7 +1,7 @@
 /**
  * @file `semaphore_unix.cpp`
  * @author Lucas Saragosa
- * @date XXX
+ * @date 2022-10-17
  * @brief Semaphore implementation for UNIX (non Apple)
  */
 
